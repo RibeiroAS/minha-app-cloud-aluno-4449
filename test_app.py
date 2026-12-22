@@ -7,7 +7,7 @@ def test_health_aluno_4449():
     assert response.status_code == 200
     data = response.get_json()
     assert data["status"] == "ok"
-    assert data["aluno_id"] == "aluno-0000"
+    assert data["aluno_id"] == "aluno-4449"
 
 
 def test_put_sem_nome_retorna_400():
