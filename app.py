@@ -6,7 +6,7 @@ ITENS = {}
 
 @app.route("/health", methods=["GET"])
 def health():
-    return jsonify({"status": "ok", "aluno_id": "aluno-9561"}), 200
+    return jsonify({"status": "ok", "aluno_id": "aluno-4449"}), 200
 
 @app.route("/itens/<item_id>", methods=["PUT"])
 def upsert_item(item_id):
